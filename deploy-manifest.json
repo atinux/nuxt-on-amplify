@@ -43,7 +43,7 @@
     "computeResources": [
       {
         "name": "default",
-        "runtime": "nodejs22.x",
+        "runtime": "nodejs18.x",
         "entrypoint": "app.vue"
       }
     ]
